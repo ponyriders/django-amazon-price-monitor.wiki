@@ -11,17 +11,17 @@ see [issue #27](https://github.com/ponyriders/django-amazon-price-monitor/issues
     * use [Caching](https://github.com/lionheart/bottlenose#caching)
     * use [ErrorHandling](https://github.com/lionheart/bottlenose#error-handling)
 * _DONE_ reshape models to necessary properties - the fields are now
-** asin
-** title
-** isbn
-** eisbn
-** binding
-** date_publication
-** date_release
-** audience_rating
-** large_image_url
-** medium_image_url
-** small_image_url
-** tiny_image_url
-** offer_url
+    * asin
+    * title
+    * isbn
+    * eisbn
+    * binding
+    * date_publication
+    * date_release
+    * audience_rating
+    * large_image_url
+    * medium_image_url
+    * small_image_url
+    * tiny_image_url
+    * offer_url
 * _DONE_ remove python-amazon-simple-product-api
