@@ -7,8 +7,10 @@ see [issue #27](https://github.com/ponyriders/django-amazon-price-monitor/issues
 
 ## ToDos
 
-* **IN_PROGRESS** use bottlenose for fetching product information
+* **IN_PROGRESS** Rebuild synchronization lifecycle
+* _DONE_ use bottlenose for fetching product information
     * use [Caching](https://github.com/lionheart/bottlenose#caching)
+        * not necessary for now
     * use [ErrorHandling](https://github.com/lionheart/bottlenose#error-handling)
 * _DONE_ reshape models to necessary properties - the fields are now
     * asin
