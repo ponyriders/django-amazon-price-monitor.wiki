@@ -8,6 +8,8 @@ see [issue #27](https://github.com/ponyriders/django-amazon-price-monitor/issues
 ## ToDos
 
 * **IN_PROGRESS** Rebuild synchronization lifecycle
+    * _DONE_ synchronize single product (upon creation)
+    * **IN_PROGRESS** periodical synchronization
 * _DONE_ use bottlenose for fetching product information
     * use [Caching](https://github.com/lionheart/bottlenose#caching)
         * not necessary for now
